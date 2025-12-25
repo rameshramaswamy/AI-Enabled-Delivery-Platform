@@ -1,0 +1,10 @@
+langgraph
+langchain-openai
+sendgrid
+twilio
+pydantic
+pytest-asyncio
+psycopg2-binary
+langgraph-checkpoint-postgres
+redis
+structlog

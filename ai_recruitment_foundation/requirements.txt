@@ -1,0 +1,16 @@
+fastapi
+uvicorn
+sqlalchemy
+psycopg2-binary
+pinecone-client
+unstructured
+python-magic
+presidio-analyzer
+presidio-anonymizer
+python-dotenv
+pydantic
+structlog
+prometheus-fastapi-instrumentator
+alembic
+asyncpg
+python-json-logger

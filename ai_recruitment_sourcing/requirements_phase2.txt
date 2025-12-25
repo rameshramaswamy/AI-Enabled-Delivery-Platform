@@ -1,0 +1,6 @@
+sentence-transformers
+openai
+pinecone-client
+numpy
+pydantic
+anthropic
